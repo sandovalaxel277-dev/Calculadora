@@ -12,6 +12,8 @@
         private System.Windows.Forms.Button btnMultiplicar;
         private System.Windows.Forms.Button btnDividir;
         private System.Windows.Forms.Label lblInstrucciones;
+        private System.Windows.Forms.Button btnPotencia;
+        private System.Windows.Forms.Button btnRaizCuadrada;
         /// <summary>
         ///  Required designer variable.
         /// </summary>
@@ -39,6 +41,8 @@
         private void InitializeComponent()
         {
             lblInstrucciones = new Label();
+            btnPotencia = new Button();
+            btnRaizCuadrada = new Button();
             lblNum1 = new Label();
             txtNum1 = new TextBox();
             lblNum2 = new Label();
@@ -55,9 +59,9 @@
             lblInstrucciones.AutoSize = true;
             lblInstrucciones.Location = new Point(12, 9);
             lblInstrucciones.Name = "lblInstrucciones";
-            lblInstrucciones.Size = new Size(539, 20);
+            lblInstrucciones.Size = new Size(760, 20);
             lblInstrucciones.TabIndex = 0;
-            lblInstrucciones.Text = "Introduce dos números y pulsa una operación: Sumar, Restar, Multiplicar, Dividir.";
+            lblInstrucciones.Text = "Introduce dos números y pulsa una operación: Sumar, Restar, Multiplicar, Dividir, Potencia (exponente entero) o Raíz (usa Número 1).";
             // 
             // lblNum1
             // 
@@ -140,12 +144,32 @@
             btnDividir.UseVisualStyleBackColor = true;
             btnDividir.Click += btnDividir_Click;
             // 
+            // btnPotencia
+            // 
+            btnPotencia.Location = new Point(240, 106);
+            btnPotencia.Name = "btnPotencia";
+            btnPotencia.Size = new Size(75, 27);
+            btnPotencia.TabIndex = 10;
+            btnPotencia.Text = "Potencia";
+            btnPotencia.UseVisualStyleBackColor = true;
+            btnPotencia.Click += btnPotencia_Click;
+            // 
+            // btnRaizCuadrada
+            // 
+            btnRaizCuadrada.Location = new Point(325, 106);
+            btnRaizCuadrada.Name = "btnRaizCuadrada";
+            btnRaizCuadrada.Size = new Size(75, 27);
+            btnRaizCuadrada.TabIndex = 11;
+            btnRaizCuadrada.Text = "Raíz";
+            btnRaizCuadrada.UseVisualStyleBackColor = true;
+            btnRaizCuadrada.Click += btnRaizCuadrada_Click;
+
             // Form1
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = SystemColors.ActiveCaption;
-            ClientSize = new Size(420, 220);
+            ClientSize = new Size(420, 260);
             Controls.Add(lblInstrucciones);
             Controls.Add(lblNum1);
             Controls.Add(txtNum1);
@@ -156,6 +180,8 @@
             Controls.Add(btnRestar);
             Controls.Add(btnMultiplicar);
             Controls.Add(btnDividir);
+            Controls.Add(btnPotencia);
+            Controls.Add(btnRaizCuadrada);
             Name = "Form1";
             Text = "Calculadora";
             ResumeLayout(false);
